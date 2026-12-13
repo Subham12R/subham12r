@@ -1,73 +1,52 @@
 <div align="center">
-
-
-<img width="1200" height="630" alt="1" src="https://github.com/user-attachments/assets/9b35df84-ae28-415f-b3a8-d5de0ebb4945" />
-
+  <img width="1200" height="630" alt="Subham Karmakar" src="https://github.com/user-attachments/assets/9b35df84-ae28-415f-b3a8-d5de0ebb4945" />
 </div>
 
 # Hi, I'm Subham Karmakar
 
-Full-stack developer and CS student at Adamas University. I build products end to end, from interface to infrastructure, and ship them somewhere real. Tech Lead at [CYCODERS](https://cycoders.in).
+I'm a full-stack developer, a computer science student at Adamas University, and the tech lead at [CYCODERS](https://cycoders.in).
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-subham12r.me-18181b?style=flat-square)](https://subham12r.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-subham12r-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham12r/)
-[![X](https://img.shields.io/badge/X-@Subham12R-18181b?style=flat-square&logo=x&logoColor=white)](https://x.com/Subham12R)
-[![Email](https://img.shields.io/badge/Email-dev@subham12r.me-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:subham@subham12r.dev)
+I build AI agents, developer tools, and web apps. I work across the stack, from designing interfaces to running services on a VPS.
 
-## Stack
+[Portfolio](https://subham12r.dev) · [Writing](https://subham12r.me/blog) · [LinkedIn](https://www.linkedin.com/in/subham12r/) · [X](https://x.com/Subham12R) · [Email](mailto:subham@subham12r.dev)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&logo=electron&logoColor=9FEAF9)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+## Selected projects
 
-## Open source
-
-| Project | Description |
+| Project | What I built |
 | --- | --- |
-| [**Trace**](https://github.com/Subham12R/Trace) | Local-first AI usage dashboard. Tracks tokens, cost and trends across Claude Code, Cursor, Codex, Gemini CLI and more. |
-| [**DevPresence**](https://github.com/Subham12R/DevPresence) | Broadcasts your live coding activity (active, idle, offline) to your portfolio, dashboard or stream overlay. |
-| [**AirBar**](https://github.com/Subham12R/airbar) | Native SwiftUI macOS menu bar app and CLI for Hitachi airCloud Go air conditioners. |
+| [Atlas](https://github.com/Subham12R/Atlas) | A desktop AI assistant that connects to local and cloud models and recalls past conversations using embeddings and an entity graph. |
+| [CMND](https://github.com/Subham12R/CMND) | A single workspace for running and supervising coding agents across Claude Code, Codex, Gemini CLI, and other tools. |
+| [Autm](https://subham12r.dev/projects/autm) | An on-device macOS agent for automating tasks from the MacBook notch. |
+| [Trace](https://github.com/Subham12R/Trace) | A local-first dashboard for comparing token usage and spending across AI coding tools. |
+| [Monitor](https://github.com/Subham12R/monitor) | A single Go binary that tracks VPS health, containers, databases, and available updates. |
+| [ComposeUI](https://compose.subham12r.dev) | An open-source React component library for animated interfaces and AI apps. [Source](https://github.com/Subham12R/compose) |
+| [Noted](https://github.com/Subham12R/Noted) | A collaborative notebook where students can edit together, ask questions about their notes, and generate flashcards. |
+| [CYCODERS](https://cycoders.in) | A platform for 200+ students and faculty to manage club memberships, events, and registrations. |
+| [Signifiya](https://signifiya.in) | A university tech fest platform covering registration, ticketing, and on-site check-in. |
 
-## Projects
+[More projects →](https://subham12r.dev/projects)
 
-| Project | Description |
-| --- | --- |
-| [**Atlas**](https://github.com/Subham12R/Atlas) | One platform for all your LLM chats. |
-| [**Panda**](https://github.com/Subham12R/Panda) | Agentic RAG system. |
-| [**Noted**](https://noted-main.vercel.app) | AI-powered note-taking web platform. |
-| [**CYCODERS**](https://cycoders.in) | Club-management platform serving 200+ students and faculty. |
-| [**Signifiya**](https://signifiya-theta.vercel.app) | Website for the 2026 university tech fest. |
-| [**Spotter**](https://spotter-topaz-phi.vercel.app) | Trucking automation. |
+## Tech stack
+
+- **AI & agents** · LangChain, LangGraph, MCP, tool calling, RAG, agent memory
+- **Models & retrieval** · OpenAI, Anthropic, Gemini, Ollama, FastEmbed, sqlite-vec
+- **Web & native apps** · TypeScript, React, Next.js, Tailwind CSS, Electron, React Native, SwiftUI
+- **Backend & APIs** · Python, FastAPI, Go, Node.js, SQLAlchemy, sqlc
+- **Databases & caching** · PostgreSQL, SQLite, MongoDB, Redis
+- **DevOps & cloud** · Linux, AWS EC2, Docker, Docker Compose, Nginx
+- **Testing & CI/CD** · pytest, Go testing, GitHub Actions, GitHub Container Registry
 
 ## Writing
 
-- [Important Concepts to Remember When Setting Up a Backend for Production](https://subham12r.me/blog/backend-to-production-concepts)
-- [From Managed Platform to VPS: How I Went From Deploying to Understanding](https://medium.com/@rikk4335/from-managed-platform-to-vps-how-i-went-from-deploying-to-understanding-652523ec694c)
-- [What My Internship Taught Me About Understanding and Debugging a Codebase](https://subham12r.me/blog/internship-debugging-lessons)
-- [How to Grind Hard in a Specific Domain](https://subham12r.me/blog/how-to-grind-hard-in-specific-domain)
+I write about deploying software, debugging unfamiliar code, and learning new skills.
 
-[All posts →](https://subham12r.me/blog)
+- [Moving from a managed platform to a VPS](https://medium.com/@rikk4335/from-managed-platform-to-vps-how-i-went-from-deploying-to-understanding-652523ec694c)
+- [Preparing a backend for production](https://subham12r.me/blog/backend-to-production-concepts)
+- [What my internship taught me about debugging an unfamiliar codebase](https://subham12r.me/blog/internship-debugging-lessons)
+- [How I approach learning one subject in depth](https://subham12r.me/blog/how-to-grind-hard-in-specific-domain)
 
-## Certifications
+[Read all posts →](https://subham12r.me/blog)
 
-<!-- Add one badge per certificate, e.g.
-[![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](CREDENTIAL_URL)
--->
+## GitHub activity
 
-## Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/18181b/Subham12R" alt="GitHub contribution calendar" width="100%" />
-
-</div>
+<img src="https://ghchart.rshah.org/18181b/Subham12R" alt="Subham Karmakar's GitHub contribution calendar" width="100%" />
